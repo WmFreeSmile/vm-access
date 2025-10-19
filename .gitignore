@@ -1,0 +1,12 @@
+target/
+
+
+*.o
+*.obj
+*.lib
+*.a
+
+*.exe
+*.dll
+
+
